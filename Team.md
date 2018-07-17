@@ -8,6 +8,8 @@
 
 [Kamil Kloch](http://kamilkloch.github.io)
 
+[Satya Konidala](https://github.com/satya23k)
+
 [Egor Lebedev](https://github.com/egorsmth)
 
 [Joe O'Pecko](https://github.com/jopecko)
